@@ -11,10 +11,6 @@
     <img src="https://img.shields.io/badge/%E5%8D%9A%E5%AE%A2-ssdsec.com-07C160?style=for-the-badge&logo=googlechrome&logoColor=white" 
 alt="blog" />
   </a>
-  <br /><br />
-  <a href="https://x.com/TarDac36529">
-    <img src="https://img.shields.io/badge/X-@TarDac36529-0d1117?style=for-the-badge&logo=x&logoColor=white" alt="x" />
-  </a>
 </div>
 
 
